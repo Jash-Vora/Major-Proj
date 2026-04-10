@@ -1,0 +1,13 @@
+flask
+flask-cors
+flask-socketio
+torch
+transformers
+pillow
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+requests
