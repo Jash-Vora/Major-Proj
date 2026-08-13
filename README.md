@@ -4,6 +4,12 @@ An AI-powered accessibility system for visually impaired users that provides rea
 
 ---
 
+## 🎥 Demo
+
+<img width="720" height="328" alt="demo" src="https://github.com/user-attachments/assets/38531e4b-592f-4afd-b4a6-7cd8a74c70ab" />
+
+*Voice-driven VQA in action — ask a question, get a spoken answer in real time.*
+
 ## 🏗️ Architecture Overview
 
 ```
